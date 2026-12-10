@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="48" viewBox="0 0 600 48" role="img" aria-labelledby="t d">
+<title id="t">Embedded Systems, Software Development, Internet of Things, Edge AI &amp; Computer Vision</title>
+<desc id="d">Animated headline cycling through: Embedded Systems, Software Development, Internet of Things, Edge AI &amp; Computer Vision.</desc>
+<style>
+text { font: 600 30px ui-monospace, SFMono-Regular, Consolas, Menlo, monospace; fill: #1a7f37; text-anchor: middle; opacity: 0; animation: cycle 11s linear infinite; }
+.p2 { animation-delay: 2.75s; }
+.p3 { animation-delay: 5.5s; }
+.p4 { animation-delay: 8.25s; }
+/* each phrase owns 2.75s of 11s: 0.35s in, 2s hold, 0.35s out */
+@keyframes cycle {
+  0% { opacity: 0; transform: translateY(6px); }
+  3.2%, 21.4% { opacity: 1; transform: translateY(0); }
+  24.6%, 100% { opacity: 0; transform: translateY(-6px); }
+}
+@media (prefers-color-scheme: dark) { text { fill: #7ee787; } }
+@media (prefers-reduced-motion: reduce) { text { animation: none; } .p1 { opacity: 1; } }
+</style>
+<text class="p1" x="300" y="34">Embedded Systems</text>
+<text class="p2" x="300" y="34">Software Development</text>
+<text class="p3" x="300" y="34">Internet of Things</text>
+<text class="p4" x="300" y="34">Edge AI &amp; Computer Vision</text>
+</svg>

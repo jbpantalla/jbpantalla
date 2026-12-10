@@ -1,6 +1,6 @@
 # Hi, I'm John Benedict Pantalla 👋
 
-<p align="center">Embedded systems · IoT · Web</p>
+<p align="center"><img src="https://raw.githubusercontent.com/jbpantalla/jbpantalla/main/assets/headline.svg" alt="Embedded Systems, Software Development, Internet of Things, Edge AI and Computer Vision" width="600"></p>
 
 Computer Engineering student at FEU Institute of Technology, Metro Manila, Philippines (expected graduation: October 2027). I work on embedded and IoT systems, a computer-vision model for plant monitoring, and web applications.
 
