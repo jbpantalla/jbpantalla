@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="48" viewBox="0 0 600 48" role="img" aria-labelledby="t d">
-<title id="t">Embedded Systems, Software Development, Internet of Things, Edge AI &amp; Computer Vision</title>
+<title id="t">Embedded Systems, Software Development, Internet of Things, Edge AI and Computer Vision</title>
 <desc id="d">Animated headline cycling through: Embedded Systems, Software Development, Internet of Things, Edge AI &amp; Computer Vision.</desc>
 <style>
 text { font: 600 30px ui-monospace, SFMono-Regular, Consolas, Menlo, monospace; fill: #1a7f37; text-anchor: middle; opacity: 0; animation: cycle 11s linear infinite; }
